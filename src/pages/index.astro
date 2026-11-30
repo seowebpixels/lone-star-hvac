@@ -1,0 +1,364 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+import { COMPANY, SERVICES, REVIEWS } from '../data/hvacData';
+---
+
+<Layout
+  title="Lone Star Climate Control | 24/7 AC Repair, Installation & HVAC Dallas–Fort Worth, TX"
+  description="DFW's trusted TDLR-licensed HVAC engineers. 90-minute 24/7 emergency AC repair, high-SEER2 replacements, furnace service & 0% APR financing across Dallas, Plano, Frisco & Fort Worth."
+>
+  <!-- HERO SECTION -->
+  <section class="relative bg-navy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,#0077B6_0%,transparent_45%),radial-gradient(circle_at_bottom_left,#132847_0%,#060E1A_80%)] opacity-90"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-semibold text-cyan-light">
+            <span>★ {COMPANY.rating}/5 Rated ({COMPANY.reviewCount} DFW Google Reviews)</span>
+            <span>•</span>
+            <span>{COMPANY.license}</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.08]">
+            Engineered to Conquer <span class="text-cyan-light">105°F Texas Summers.</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl">
+            From 90-minute 24/7 emergency AC repairs to Manual J engineered variable-speed replacements, Lone Star Climate Control keeps Dallas–Fort Worth homes cool, dry, and energy-efficient.
+          </p>
+
+          <!-- Value Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+              <div class="font-display font-bold text-white text-sm">Zero Overtime Fees</div>
+              <div class="text-xs text-slate-400 mt-0.5">Same flat rate nights & weekends</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+              <div class="font-display font-bold text-white text-sm">10-Yr Parts & Labor</div>
+              <div class="text-xs text-slate-400 mt-0.5">Full bumper-to-bumper coverage</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+              <div class="font-display font-bold text-white text-sm">0% APR for 18 Mos</div>
+              <div class="text-xs text-slate-400 mt-0.5">Or payments from $119/mo</div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href={COMPANY.phoneHref} class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl font-display font-extrabold text-base bg-ember hover:bg-ember-dark text-white shadow-xl transition-all">
+              <span>Call 24/7 Dispatch: {COMPANY.phone}</span>
+            </a>
+            <a href="/services/" class="inline-flex items-center justify-center px-7 py-4 rounded-xl font-display font-bold text-base bg-white/10 hover:bg-white/15 border border-white/20 text-white transition-all">
+              Explore All Services
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Quick Dispatch Form -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-navy-900 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-ember">Fast Online Scheduling</span>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy-900 mt-0.5">Book Priority HVAC Service</h2>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">Live Today</span>
+            </div>
+
+            <form action="/contact/" method="get" class="space-y-4">
+              <div>
+                <label for="hero-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Full Name *</label>
+                <input id="hero-name" name="name" type="text" required placeholder="e.g. Jordan Matthews" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-cyan-brand" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="hero-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Phone Number *</label>
+                  <input id="hero-phone" name="phone" type="tel" required placeholder="(214) 555-0199" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-cyan-brand" />
+                </div>
+                <div>
+                  <label for="hero-zip" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">DFW ZIP Code *</label>
+                  <input id="hero-zip" name="zip" type="text" required placeholder="75244" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-cyan-brand" />
+                </div>
+              </div>
+              <div>
+                <label for="hero-service" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Service Needed</label>
+                <select id="hero-service" name="service" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-cyan-brand">
+                  <option value="ac-repair">AC Not Cooling / Emergency Repair ($89 Diagnostic)</option>
+                  <option value="ac-install">New AC / System Replacement Free Estimate</option>
+                  <option value="tune-up">$69 Seasonal Precision Tune-Up Special</option>
+                  <option value="heating">Heating / Furnace / Heat Pump Service</option>
+                  <option value="iaq">Indoor Air Quality / Dehumidifier / Ducts</option>
+                </select>
+              </div>
+              <button type="submit" class="w-full py-4 rounded-xl font-display font-extrabold text-base bg-cyan-brand hover:bg-navy-900 text-white shadow-lg transition-colors cursor-pointer">
+                Lock In My Priority Appointment →
+              </button>
+              <p class="text-[11px] text-center text-slate-500">
+                Diagnostic fee is <strong class="text-navy-900">100% waived</strong> when you approve any repair. No spam, ever.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS & CREDENTIALS STRIP -->
+  <section class="bg-slate-surface border-b border-slate-200 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-6 text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider">
+      <span>Factory Authorized & Servicing All Major Brands:</span>
+      <div class="flex flex-wrap items-center gap-6 sm:gap-10 text-navy-900 font-display text-base">
+        <span>CARRIER</span>
+        <span>TRANE</span>
+        <span>LENNOX</span>
+        <span>MITSUBISHI ELECTRIC</span>
+        <span>RHEEM</span>
+        <span>GOODMAN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPREHENSIVE SERVICES GRID -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Complete Residential & Commercial Capabilities</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Every HVAC Solution Under One Roof</h2>
+        <p class="text-slate-600 text-lg mt-3">Whether you need an emergency midnight capacitor swap in Dallas or a multi-zone variable-speed system engineered for a 4,000 sq. ft. home in Frisco, our NATE-certified teams deliver.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {SERVICES.map((service) => (
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between hover:border-cyan-brand hover:shadow-xl transition-all group">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-slate-surface text-cyan-brand">
+                  {service.category}
+                </span>
+                <span class="text-xs font-semibold text-slate-400">{service.responseTime.split(' ')[0]} {service.responseTime.split(' ')[1]}</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-navy-900 group-hover:text-cyan-brand transition-colors">
+                <a href={`/services/${service.slug}/`}>{service.shortTitle}</a>
+              </h3>
+              <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">{service.summary}</p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-slate-100">
+              <div class="text-xs font-bold text-navy-900 mb-3">{service.startingPrice}</div>
+              <a href={`/services/${service.slug}/`} class="inline-flex items-center text-sm font-bold text-cyan-brand group-hover:translate-x-1 transition-transform">
+                Explore {service.shortTitle} →
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASONAL PROMO BANNER -->
+  <section class="py-12 bg-cyan-brand text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+      <div class="space-y-2">
+        <span class="inline-block px-3 py-1 rounded-full bg-navy-900 text-xs font-bold uppercase tracking-wider">Limited DFW Seasonal Offer</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">$69 Texas Precision AC & Heating Tune-Up (Reg. $149)</h2>
+        <p class="text-cyan-50 max-w-2xl">Includes 28-point digital refrigerant check, outdoor condenser coil wash, condensate drain flush, and capacitor amp-draw test.</p>
+      </div>
+      <a href="/contact/?service=tune-up" class="shrink-0 px-8 py-4 rounded-xl bg-navy-900 hover:bg-navy-950 text-white font-display font-extrabold text-base shadow-xl transition-all">
+        Claim $69 Tune-Up →
+      </a>
+    </div>
+  </section>
+
+  <!-- WHY LONE STAR VS AVERAGE CONTRACTORS TABLE -->
+  <section class="py-20 bg-slate-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">The Engineering Difference</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Why Texas Homeowners Switch to Lone Star</h2>
+        <p class="text-slate-600 mt-3">Most HVAC companies rely on high-pressure commissioned salespeople and guesswork sizing. We run our business like an engineering firm.</p>
+      </div>
+
+      <div class="overflow-x-auto bg-white rounded-2xl shadow-lg border border-slate-200">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-navy-900 text-white">
+              <th class="p-5 font-display font-bold text-sm sm:text-base">Standard / Guarantee</th>
+              <th class="p-5 font-display font-extrabold text-sm sm:text-base bg-cyan-brand">Lone Star Climate Control</th>
+              <th class="p-5 font-display font-bold text-sm sm:text-base text-slate-300">Typical Chuck-in-a-Truck / Big PE Chains</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            <tr>
+              <td class="p-5 font-bold text-navy-900">System Sizing Method</td>
+              <td class="p-5 font-semibold text-emerald-700 bg-cyan-brand/5">✓ Room-by-Room ACCA Manual J & Static Pressure Audit</td>
+              <td class="p-5 text-slate-500">✕ "Rule of thumb" square-footage guessing</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-navy-900">After-Hours & Weekend Pricing</td>
+              <td class="p-5 font-semibold text-emerald-700 bg-cyan-brand/5">✓ $0 Overtime Surcharge — Flat Book Rate 24/7/365</td>
+              <td class="p-5 text-slate-500">✕ 1.5x to 2x emergency overtime markups</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-navy-900">Technician Compensation</td>
+              <td class="p-5 font-semibold text-emerald-700 bg-cyan-brand/5">✓ Salaried NATE-Certified Craftsmen (Zero Sales Quotas)</td>
+              <td class="p-5 text-slate-500">✕ Commission-only techs pressured to condemn working units</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-navy-900">Installation Labor Warranty</td>
+              <td class="p-5 font-semibold text-emerald-700 bg-cyan-brand/5">✓ Full 10-Year Parts & 10-Year Labor Warranty</td>
+              <td class="p-5 text-slate-500">✕ 1-year labor warranty (you pay labor after year 1)</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-navy-900">Performance Guarantee</td>
+              <td class="p-5 font-semibold text-emerald-700 bg-cyan-brand/5">✓ Written 2°F Temperature Guarantee or We Fix It Free</td>
+              <td class="p-5 text-slate-500">✕ Tail-light warranty once the check clears</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINANCING SPOTLIGHT -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-navy-900 text-white p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">Flexible Payment Plans & Texas Rebates</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">Upgrade to a High-SEER2 System for as Low as $119/Month</h2>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            Don’t drain your savings when an unexpected summer breakdown hits. We partner with Wells Fargo, Synchrony, and GoodLeap to offer instant 60-second soft-credit pre-approvals—plus we handle up to <strong class="text-white">$2,000 in Federal 25C Tax Credits</strong> and <strong class="text-white">Oncor utility rebates</strong>.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="/financing/" class="px-7 py-4 rounded-xl bg-cyan-brand hover:bg-cyan-light hover:text-navy-950 font-display font-extrabold text-sm sm:text-base transition-all">
+              Calculate Monthly Payments →
+            </a>
+            <a href="/contact/" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 font-display font-bold text-sm sm:text-base transition-all">
+              Get Free In-Home Quote
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-6 rounded-2xl bg-navy-800 border border-white/10">
+            <div class="text-3xl font-display font-extrabold text-cyan-light">0% APR</div>
+            <div class="font-bold text-white mt-1">For 18 Months</div>
+            <p class="text-xs text-slate-400 mt-2">Same-as-cash financing with zero interest when paid within 18 months.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-navy-800 border border-white/10">
+            <div class="text-3xl font-display font-extrabold text-emerald-400">$2,000</div>
+            <div class="font-bold text-white mt-1">Federal 25C Credit</div>
+            <p class="text-xs text-slate-400 mt-2">IRS tax credit on qualifying high-efficiency heat pump systems.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-navy-800 border border-white/10">
+            <div class="text-3xl font-display font-extrabold text-amber-400">$119/mo</div>
+            <div class="font-bold text-white mt-1">Low Fixed APR</div>
+            <p class="text-xs text-slate-400 mt-2">Extended 120-month terms with zero prepayment penalties.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-navy-800 border border-white/10">
+            <div class="text-3xl font-display font-extrabold text-white">60 Sec</div>
+            <div class="font-bold text-white mt-1">Soft-Pull Approval</div>
+            <p class="text-xs text-slate-400 mt-2">Check your exact rate without impacting your credit score.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS PREVIEW -->
+  <section class="py-20 bg-slate-surface border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Verified North Texas Homeowners</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Rated {COMPANY.rating}/5 Across {COMPANY.reviewCount} Local Reviews</h2>
+        </div>
+        <a href="/reviews/" class="font-display font-bold text-sm text-cyan-brand hover:underline">Read All Reviews & Case Studies →</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {REVIEWS.slice(0, 3).map((r) => (
+          <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-amber-400 text-lg tracking-wider mb-3">★★★★★</div>
+              <p class="text-slate-700 text-sm leading-relaxed">"{r.quote}"</p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-slate-100">
+              <div class="font-display font-bold text-navy-900 text-sm">{r.name}</div>
+              <div class="text-xs text-slate-500">{r.city} • <span class="text-cyan-brand font-semibold">{r.service}</span></div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- DFW SERVICE AREAS & FAQ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <!-- DFW Areas -->
+      <div class="lg:col-span-5 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Rapid Metroplex Coverage</span>
+        <h2 class="text-3xl font-extrabold text-navy-900">Serving Dallas–Fort Worth & Surrounding Communities</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Our GPS-routed dispatch fleet covers the entire DFW Metroplex from our Dallas headquarters and regional staging hubs.
+        </p>
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          {COMPANY.cities.map((c) => (
+            <div class="p-3.5 rounded-xl bg-slate-surface border border-slate-200">
+              <div class="font-display font-bold text-navy-900 text-sm">{c.name}, TX</div>
+              <div class="text-xs text-slate-500 mt-0.5">Avg Arrival: {c.driveTime}</div>
+            </div>
+          ))}
+        </div>
+        <a href="/service-areas/" class="inline-block pt-2 font-display font-bold text-sm text-cyan-brand hover:underline">
+          View All DFW Cities & ZIP Codes →
+        </a>
+      </div>
+
+      <!-- Interactive FAQ -->
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Common Homeowner Questions</span>
+        <h2 class="text-3xl font-extrabold text-navy-900 mb-6">Texas HVAC Frequently Asked Questions</h2>
+
+        <details class="group rounded-2xl border border-slate-200 p-5 open:bg-slate-surface" open>
+          <summary class="font-display font-bold text-navy-900 cursor-pointer list-none flex items-center justify-between">
+            <span>How much does a new AC system cost in Dallas–Fort Worth?</span>
+            <span class="text-cyan-brand font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            In DFW, a complete code-compliant AC and air handler/furnace replacement typically ranges from <strong>$7,800 to $16,500+</strong> depending on home tonnage (2 to 5 tons), SEER2 efficiency rating, and whether ductwork modifications are required. With our 120-month financing, monthly payments start around <strong>$119/month</strong>.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl border border-slate-200 p-5 open:bg-slate-surface">
+          <summary class="font-display font-bold text-navy-900 cursor-pointer list-none flex items-center justify-between">
+            <span>What is the new SEER2 standard in Texas and why does it matter?</span>
+            <span class="text-cyan-brand font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Texas falls under the DOE Southwest/Southeast region requiring a minimum of <strong>14.3 SEER2 (15 SEER)</strong> for split residential systems. Upgrading to a 17–19 SEER2 variable-speed system dramatically lowers peak summer electric bills and pulls far more humidity out of indoor air.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl border border-slate-200 p-5 open:bg-slate-surface">
+          <summary class="font-display font-bold text-navy-900 cursor-pointer list-none flex items-center justify-between">
+            <span>Why is my upstairs 8 degrees hotter than my downstairs?</span>
+            <span class="text-cyan-brand font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Heat rises, attic roof decks in Texas reach 150°F+, and most builders install undersized upstairs return air ducts. We solve this permanently using static pressure balancing, dedicated upstairs return drops, attic duct sealing, or motorized zoning dampers.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl border border-slate-200 p-5 open:bg-slate-surface">
+          <summary class="font-display font-bold text-navy-900 cursor-pointer list-none flex items-center justify-between">
+            <span>Are you licensed and insured by the State of Texas?</span>
+            <span class="text-cyan-brand font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Yes. Lone Star Climate Control holds a Class A Unlimited Air Conditioning & Refrigeration Contractor License through the Texas Department of Licensing & Regulation (<strong>{COMPANY.license}</strong>), carries $2M in general liability coverage, and background-checks every technician.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+</Layout>

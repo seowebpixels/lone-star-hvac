@@ -1,0 +1,155 @@
+﻿---
+import Layout from '../../layouts/Layout.astro';
+import { COMPANY } from '../../data/hvacData';
+---
+
+<Layout
+  title="Comfort Shield HVAC Maintenance Plan ($19/mo) | Lone Star Climate Control"
+  description="Preventative HVAC maintenance membership in Dallas–Fort Worth for $19/mo. Two seasonal precision tune-ups, front-of-line priority dispatch, 15% repair savings & $100/yr loyalty credit."
+>
+  <!-- HERO -->
+  <section class="bg-navy-900 text-white py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xs font-bold uppercase tracking-widest text-cyan-light mb-3">
+        <a href="/services/" class="hover:underline">Services</a> / Comfort Shield Maintenance Club
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold max-w-4xl leading-[1.08]">
+        Comfort Shield Preventative Maintenance — Just $19/Month
+      </h1>
+      <p class="text-lg sm:text-xl text-slate-300 mt-5 max-w-3xl leading-relaxed">
+        Over 80% of mid-July compressor failures and winter heat-exchanger breakdowns trace back to skipped preventative maintenance. Our Comfort Shield Club keeps your manufacturer warranty 100% valid, cuts summer electric waste, puts you at the front of our dispatch queue, and banks $100/year toward a future system upgrade.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 max-w-3xl">
+        <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+          <div class="font-display font-extrabold text-cyan-light text-lg">2 Tune-Ups / Year</div>
+          <div class="text-xs text-slate-300 mt-0.5">28-pt Spring AC + 24-pt Fall Heating</div>
+        </div>
+        <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+          <div class="font-display font-extrabold text-emerald-400 text-lg">15% Off Repairs</div>
+          <div class="text-xs text-slate-300 mt-0.5">Plus $0 diagnostic fees 24/7/365</div>
+        </div>
+        <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+          <div class="font-display font-extrabold text-amber-400 text-lg">$100/Yr Credit</div>
+          <div class="text-xs text-slate-300 mt-0.5">Banked up to $1,000 toward new equipment</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4 mt-9">
+        <a href="/contact/?service=maintenance-plan" class="px-8 py-4 rounded-xl bg-ember hover:bg-ember-dark text-white font-display font-extrabold text-base shadow-xl transition-all">
+          Join Comfort Shield ($19/mo or $219/yr) →
+        </a>
+        <a href={COMPANY.phoneHref} class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-display font-bold text-base transition-all">
+          Questions? Call {COMPANY.phone}
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- DEEP BODY COPY & SEASONAL CHECKLISTS -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-7 space-y-6 text-slate-700 leading-relaxed">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Engineered Protection for North Texas Homes</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Why "Filter-Only" Tune-Ups Leave Texas Homeowners Exposed</h2>
+        <p>
+          In Dallas–Fort Worth, your air conditioner logs over 2,600 runtime hours every summer—more than double the national average. Cottonwood fluff, Bermuda grass clippings, and road dust coat outdoor condenser fins like a winter blanket, forcing compressor head pressures up by 30% and burning out capacitors and compressors early.
+        </p>
+        <p>
+          Furthermore, every major manufacturer (Carrier, Trane, Lennox, Rheem, Goodman) explicitly requires documented annual professional maintenance to honor their 10-year parts warranty. One skipped year can give a manufacturer grounds to deny a $2,400 compressor or evaporator coil claim.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+          <div class="p-6 rounded-2xl bg-slate-surface border border-slate-200 space-y-2.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-brand">Spring Cooling Visit</span>
+            <h3 class="text-lg font-extrabold text-navy-900">28-Point Summer Readiness</h3>
+            <ul class="space-y-1.5 text-xs text-slate-700">
+              <li>✓ Foaming non-acid chemical condenser coil wash</li>
+              <li>✓ Digital superheat & subcooling refrigerant calibration</li>
+              <li>✓ Dual-run capacitor microfarad & contactor pitting test</li>
+              <li>✓ Condensate drain flush, algaecide tablet & float switch test</li>
+              <li>✓ Blower wheel amp-draw & 20°F delta-T split verification</li>
+            </ul>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-surface border border-slate-200 space-y-2.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-ember">Fall Heating Visit</span>
+            <h3 class="text-lg font-extrabold text-navy-900">24-Point Winter Safety Check</h3>
+            <ul class="space-y-1.5 text-xs text-slate-700">
+              <li>✓ Borescope camera inspection of furnace heat exchanger</li>
+              <li>✓ Digital ambient & flue carbon monoxide (CO) safety sweep</li>
+              <li>✓ Flame sensor polishing, ignitor ohm check & gas pressure test</li>
+              <li>✓ Heat pump defrost cycle & auxiliary electric heat strip test</li>
+              <li>✓ Thermostat staging & emergency heat lock-out calibration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="rounded-3xl bg-navy-900 text-white p-8 space-y-5 shadow-xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">The Math Pays for Itself</span>
+          <h3 class="text-2xl font-extrabold">Comfort Shield Membership Perks</h3>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li>✓ <strong>$19/mo (or $219/yr)</strong> — covers 2 full seasonal visits ($298 standalone value)</li>
+            <li>✓ <strong>100% No-Breakdown Guarantee</strong> — if your tuned unit fails that season, we waive the diagnostic fee and credit your membership toward the repair</li>
+            <li>✓ <strong>Front-of-Line VIP Dispatch</strong> during 105°F July heatwaves</li>
+            <li>✓ <strong>15% Off All Repairs & IAQ Upgrades</strong></li>
+            <li>✓ <strong>$100/Year Replacement Loyalty Bank</strong> (up to $1,000 toward a new system)</li>
+          </ul>
+          <a href="/contact/?service=maintenance-plan" class="block text-center py-4 rounded-xl bg-ember hover:bg-ember-dark text-white font-display font-extrabold text-sm transition-colors">
+            Enroll Online in 60 Seconds →
+          </a>
+        </div>
+
+        <div class="rounded-2xl bg-slate-surface border border-slate-200 p-6 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-cyan-brand">Two-Story DFW Home Discount</div>
+          <h4 class="font-display font-extrabold text-base text-navy-900">20% Off Each Additional System</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Have separate upstairs and downstairs units? Add your second or third system for just <strong>$15/mo each</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE COMPARISON TABLE -->
+  <section class="py-20 bg-slate-surface border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-brand">Annual Value Breakdown</span>
+        <h2 class="text-3xl font-extrabold text-navy-900 mt-1">Comfort Shield Member vs. Pay-As-You-Go Homeowner</h2>
+      </div>
+      <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-navy-900 text-white">
+              <th class="p-4 font-display font-bold">Annual Service / Benefit</th>
+              <th class="p-4 font-display font-extrabold bg-cyan-brand">Comfort Shield ($219/yr)</th>
+              <th class="p-4 font-display font-bold text-slate-300">Non-Member Retail Cost</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <td class="p-4 font-bold text-navy-900">Spring AC & Fall Heating Precision Tune-Ups</td>
+              <td class="p-4 font-semibold text-emerald-700 bg-cyan-brand/5">✓ Included ($0)</td>
+              <td class="p-4 text-slate-500">$298 ($149 × 2 visits)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-bold text-navy-900">After-Hours / Emergency Diagnostic Fee</td>
+              <td class="p-4 font-semibold text-emerald-700 bg-cyan-brand/5">✓ $0 Waived 24/7</td>
+              <td class="p-4 text-slate-500">$89 per dispatch</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-bold text-navy-900">Repair & Indoor Air Quality Savings</td>
+              <td class="p-4 font-semibold text-emerald-700 bg-cyan-brand/5">✓ 15% Automatic Discount</td>
+              <td class="p-4 text-slate-500">Full retail rate</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-bold text-navy-900">Future System Replacement Credit</td>
+              <td class="p-4 font-semibold text-emerald-700 bg-cyan-brand/5">✓ +$100 Banked Every Year</td>
+              <td class="p-4 text-slate-500">$0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</Layout>

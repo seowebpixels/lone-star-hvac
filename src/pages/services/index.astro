@@ -1,0 +1,66 @@
+﻿---
+import Layout from '../../layouts/Layout.astro';
+import { COMPANY, SERVICES } from '../../data/hvacData';
+---
+
+<Layout
+  title="All HVAC Services | AC Repair, Installation, Heating & IAQ | Lone Star Climate Control"
+  description="Complete residential and commercial HVAC services in Dallas–Fort Worth: 24/7 AC repair, high-SEER2 replacements, gas furnaces, ductless mini-splits, IAQ & maintenance plans."
+>
+  <section class="bg-navy-900 text-white py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">Full-Spectrum HVAC Engineering</span>
+      <h1 class="text-4xl sm:text-5xl font-extrabold mt-2 max-w-3xl leading-tight">
+        Residential & Commercial HVAC Services Across Dallas–Fort Worth
+      </h1>
+      <p class="text-lg text-slate-300 mt-4 max-w-2xl">
+        Every service is backed by {COMPANY.license}, upfront flat-rate pricing, and salaried NATE-certified technicians.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      {SERVICES.map((service) => (
+        <div class="rounded-3xl border border-slate-200 p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center hover:border-cyan-brand transition-colors">
+          <div class="lg:col-span-8 space-y-3">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-surface text-cyan-brand">{service.category}</span>
+              <span class="text-xs font-semibold text-slate-500">Response: {service.responseTime}</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900">{service.title}</h2>
+            <p class="text-sm font-semibold text-cyan-brand">{service.tagline}</p>
+            <p class="text-slate-600 leading-relaxed">{service.summary}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 text-xs text-slate-700">
+              {service.included.slice(0, 4).map((item) => (
+                <div class="flex items-start gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span>
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 bg-slate-surface rounded-2xl p-6 border border-slate-200 space-y-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Pricing / Starting At</span>
+              <div class="font-display font-extrabold text-lg text-navy-900 mt-0.5">{service.startingPrice}</div>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Coverage Guarantee</span>
+              <div class="font-semibold text-sm text-emerald-700 mt-0.5">{service.warranty}</div>
+            </div>
+            <div class="pt-2 flex flex-col gap-2.5">
+              <a href={`/services/${service.slug}/`} class="w-full text-center py-3 rounded-xl bg-navy-900 hover:bg-cyan-brand text-white font-display font-bold text-sm transition-colors">
+                Full Service Details →
+              </a>
+              <a href="/contact/" class="w-full text-center py-3 rounded-xl bg-ember hover:bg-ember-dark text-white font-display font-bold text-sm transition-colors">
+                Book {service.shortTitle}
+              </a>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</Layout>

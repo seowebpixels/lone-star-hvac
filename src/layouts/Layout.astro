@@ -1,0 +1,76 @@
+﻿---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { COMPANY } from '../data/hvacData';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+}
+
+const { title, description, canonical } = Astro.props;
+const canonicalURL = canonical ?? new URL(Astro.url.pathname, Astro.site ?? 'https://lonestarclimatecontrol.com').href;
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": COMPANY.name,
+  "image": "https://lonestarclimatecontrol.com/og-hvac.jpg",
+  "telephone": "+1-214-555-0194",
+  "email": COMPANY.email,
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4820 Lyndon B Johnson Fwy, Suite 310",
+    "addressLocality": "Dallas",
+    "addressRegion": "TX",
+    "postalCode": "75244",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 32.9255,
+    "longitude": -96.8266
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "areaServed": COMPANY.cities.map(c => ({ "@type": "City", "name": `${c.name}, TX` })),
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": COMPANY.rating,
+    "reviewCount": COMPANY.reviewCount
+  }
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body class="antialiased selection:bg-cyan-brand selection:text-white">
+    <Navbar />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

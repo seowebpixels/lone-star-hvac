@@ -1,0 +1,138 @@
+﻿---
+import Layout from '../layouts/Layout.astro';
+import { COMPANY, SERVICES } from '../data/hvacData';
+---
+
+<Layout
+  title="Contact & 24/7 HVAC Dispatch Dallas–Fort Worth | Lone Star Climate Control"
+  description="Schedule 24/7 AC repair, heating service, or a free replacement estimate in Dallas, Plano, Frisco, Irving & Fort Worth. Call (214) 555-0194 or book online."
+>
+  <section class="bg-navy-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">Live DFW Dispatch • 24 Hours / 7 Days</span>
+      <h1 class="text-4xl sm:text-5xl font-extrabold mt-2">Schedule Service or Request a Free Estimate</h1>
+      <p class="text-lg text-slate-300 mt-3 max-w-2xl">
+        Need immediate emergency cooling or heating help? Call <a href={COMPANY.phoneHref} class="text-white font-bold underline">{COMPANY.phone}</a> for live dispatch, or submit your request below for a 15-minute callback.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <!-- Left Form -->
+      <div class="lg:col-span-7 bg-slate-surface rounded-3xl p-8 sm:p-10 border border-slate-200">
+        <h2 class="text-2xl font-extrabold text-navy-900 mb-6">Dispatch & Quote Request Form</h2>
+
+        <form id="contact-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="c-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+              <input id="c-name" name="name" type="text" required placeholder="Jordan Matthews" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm" />
+            </div>
+            <div>
+              <label for="c-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Best Phone Number *</label>
+              <input id="c-phone" name="phone" type="tel" required placeholder="(214) 555-0199" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="c-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address *</label>
+              <input id="c-email" name="email" type="email" required placeholder="jordan@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm" />
+            </div>
+            <div>
+              <label for="c-address" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Street Address & DFW City *</label>
+              <input id="c-address" name="address" type="text" required placeholder="e.g. 4120 Oak Lawn Ave, Dallas TX" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="c-service" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service Category</label>
+              <select id="c-service" name="service" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm">
+                {SERVICES.map((s) => (
+                  <option value={s.slug}>{s.title}</option>
+                ))}
+                <option value="tune-up">$69 Seasonal Tune-Up Special</option>
+              </select>
+            </div>
+            <div>
+              <label for="c-urgency" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Urgency Level</label>
+              <select id="c-urgency" name="urgency" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm">
+                <option value="emergency">Emergency — No Cooling / No Heat Right Now</option>
+                <option value="today">Same-Day / Next-Day Repair</option>
+                <option value="estimate">Free In-Home Replacement Estimate</option>
+                <option value="maintenance">Routine Maintenance / Tune-Up</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="c-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Describe What Your System Is Doing (Optional)</label>
+            <textarea id="c-notes" name="notes" rows="4" placeholder="e.g. Outdoor unit is humming but fan isn't spinning, system is ~9 years old..." class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl bg-ember hover:bg-ember-dark text-white font-display font-extrabold text-base shadow-lg transition-all cursor-pointer">
+            Submit Priority Dispatch Request →
+          </button>
+
+          <div id="form-success" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold">
+            ✓ Dispatch Ticket Created! Our DFW coordinator has received your request and will text/call you within 15 minutes. For immediate emergency routing, call {COMPANY.phone}.
+          </div>
+        </form>
+      </div>
+
+      <!-- Right Contact Info -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="p-7 rounded-2xl bg-navy-900 text-white space-y-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-cyan-light">Direct Dispatch Lines</span>
+          <h3 class="text-2xl font-extrabold">24/7 Emergency & Service Desk</h3>
+          <div class="space-y-3 text-sm">
+            <div>
+              <span class="text-slate-400 block text-xs uppercase font-bold">24/7 Main Dispatch & Emergency</span>
+              <a href={COMPANY.phoneHref} class="text-2xl font-display font-extrabold text-white hover:text-cyan-light">{COMPANY.phone}</a>
+            </div>
+            <div>
+              <span class="text-slate-400 block text-xs uppercase font-bold">Email Dispatch & Estimates</span>
+              <a href={`mailto:${COMPANY.email}`} class="text-cyan-light font-semibold hover:underline">{COMPANY.email}</a>
+            </div>
+            <div>
+              <span class="text-slate-400 block text-xs uppercase font-bold">Dallas Headquarters & Parts Warehouse</span>
+              <p class="text-slate-200 mt-0.5">{COMPANY.address}</p>
+            </div>
+            <div>
+              <span class="text-slate-400 block text-xs uppercase font-bold">Texas State Contractor License</span>
+              <p class="text-slate-200 mt-0.5">{COMPANY.license} (Class A Unlimited)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-7 rounded-2xl border border-slate-200 space-y-3">
+          <h3 class="text-lg font-extrabold text-navy-900">Operating Hours</h3>
+          <div class="flex justify-between text-sm py-1.5 border-b border-slate-100">
+            <span class="font-semibold text-slate-700">24/7 Emergency Repair Dispatch</span>
+            <span class="font-bold text-emerald-600">Open 24 Hours / 365 Days</span>
+          </div>
+          <div class="flex justify-between text-sm py-1.5 border-b border-slate-100">
+            <span class="font-semibold text-slate-700">Installations & Free Estimates</span>
+            <span class="text-navy-900 font-semibold">Mon–Sat: 7:00 AM – 8:00 PM</span>
+          </div>
+          <div class="flex justify-between text-sm py-1.5">
+            <span class="font-semibold text-slate-700">Sunday Commercial Crane Swaps</span>
+            <span class="text-navy-900 font-semibold">By Scheduled SLA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('contact-form') as HTMLFormElement;
+    const successBox = document.getElementById('form-success');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      successBox?.classList.remove('hidden');
+      form.reset();
+    });
+  </script>
+</Layout>
