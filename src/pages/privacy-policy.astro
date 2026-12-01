@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { COMPANY } from '../data/hvacData';
+---
+
+<Layout
+  title="Privacy Policy | Lone Star Climate Control — Dallas–Fort Worth HVAC"
+  description="Read Lone Star Climate Control's Privacy Policy, including Texas data privacy disclosures, SMS communication terms, and how we protect homeowner information across DFW."
+>
+  <!-- Hero -->
+  <section class="bg-navy-900 text-white py-14 lg:py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">Legal &amp; Compliance</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-2 leading-tight">
+        Privacy Policy
+      </h1>
+      <p class="text-sm text-slate-300 mt-3">
+        Effective Date: January 1, 2026 &bull; {COMPANY.name} &bull; Serving Dallas–Fort Worth, TX
+      </p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 text-slate-700 leading-relaxed">
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">1. Overview &amp; Scope</h2>
+        <p>
+          {COMPANY.name} (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) respects the privacy of Texas homeowners and commercial property owners. This Privacy Policy explains what information we collect when you visit our website, request an HVAC estimate, schedule service dispatch, apply for third-party financing, or communicate with our team by phone, email, or SMS.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">2. Information We Collect</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Contact &amp; Property Information:</strong> Name, phone number, email address, Dallas–Fort Worth service address, preferred appointment window, and notes regarding your heating, cooling, or indoor air quality equipment.</li>
+          <li><strong>Service &amp; Rebate Records:</strong> ACCA Manual J load calculation details, equipment model/serial numbers, warranty registrations, and documentation required to process Oncor or manufacturer rebate paperwork on your behalf.</li>
+          <li><strong>Technical &amp; Usage Data:</strong> Browser type, device information, IP address, referring pages, and standard analytics cookies used to maintain site security and measure page performance.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">3. How We Use Your Information</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Schedule and dispatch TDLR-licensed and NATE-certified technicians for repairs, maintenance, and installations.</li>
+          <li>Deliver written flat-rate quotes, system design proposals, invoices, and warranty certificates.</li>
+          <li>Send appointment confirmations, technician arrival alerts, and seasonal maintenance reminders.</li>
+          <li>Submit utility or manufacturer rebate applications when authorized by you.</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-surface border border-slate-200 rounded-xl p-6">
+        <h2 class="text-xl font-bold text-navy-900 mb-3">4. SMS &amp; Mobile Messaging Privacy (A2P 10DLC Compliance)</h2>
+        <p class="mb-3">
+          When you provide your mobile phone number and opt in to receive text messages from {COMPANY.name}, we use your number strictly for service dispatch updates, appointment reminders, estimate follow-ups, or customer support communications you have consented to receive.
+        </p>
+        <p class="font-semibold text-navy-900 mb-3">
+          No mobile information, phone numbers, or text messaging originator opt-in data and consent will be shared with or sold to any third parties or affiliates for marketing or promotional purposes.
+        </p>
+        <p>
+          All the above sharing categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, excluding aggregators and providers of the text message services strictly necessary to deliver your messages. You may opt out at any time by replying <strong>STOP</strong>, or reply <strong>HELP</strong> for assistance.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">5. How Information Is Shared</h2>
+        <p class="mb-3">
+          We do not sell your personal information. We share limited data only when necessary to operate our business or fulfill your request:
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Operational Service Providers:</strong> Field-dispatch software, customer support platforms, cloud hosting, and SMS delivery carriers bound by confidentiality and data-protection obligations.</li>
+          <li><strong>Financing &amp; Rebate Administrators:</strong> Third-party lenders (only if you initiate a soft-pull financing application) and utility or equipment manufacturers when submitting rebates on your behalf.</li>
+          <li><strong>Legal &amp; Safety Compliance:</strong> Regulatory agencies or law enforcement when required by Texas or federal law.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">6. Your Privacy Rights (Texas Data Privacy &amp; Security Act)</h2>
+        <p class="mb-3">
+          Under applicable Texas privacy law, eligible Texas residents have the right to:
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Confirm whether we process your personal data and request access to that data.</li>
+          <li>Correct inaccuracies in personal data we hold about you.</li>
+          <li>Request deletion of personal data provided by or obtained about you.</li>
+          <li>Obtain a portable copy of your personal data where processing is automated.</li>
+          <li>Opt out of any targeted advertising or sale of personal data (note: {COMPANY.name} does not sell personal data).</li>
+        </ul>
+        <p class="mt-3">
+          To submit a privacy request or appeal a decision regarding a request, contact us via our <a href="/contact/" class="text-navy-900 font-semibold underline hover:text-cyan-700">Contact page</a> or call {COMPANY.phone}. We respond to verified requests within 45 days.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">7. Data Security &amp; Retention</h2>
+        <p>
+          We maintain reasonable administrative, technical, and physical safeguards—including encrypted HTTPS transport, role-based access controls, and vetted service processors—to protect your information against unauthorized access or disclosure. We retain service and warranty records only as long as needed to support your HVAC equipment, honor written guarantees, and satisfy Texas licensing and tax recordkeeping rules.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">8. Contact Us</h2>
+        <p>
+          If you have questions about this Privacy Policy or our data practices, reach {COMPANY.name} at {COMPANY.phone} or through our <a href="/contact/" class="text-navy-900 font-semibold underline hover:text-cyan-700">online contact form</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>

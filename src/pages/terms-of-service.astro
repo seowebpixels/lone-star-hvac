@@ -1,0 +1,87 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { COMPANY } from '../data/hvacData';
+---
+
+<Layout
+  title="Terms of Service | Lone Star Climate Control — Dallas–Fort Worth HVAC"
+  description="Review the Terms of Service for Lone Star Climate Control, covering online HVAC estimates, utility rebate disclaimers, SMS messaging terms, and Texas governing law."
+>
+  <!-- Hero -->
+  <section class="bg-navy-900 text-white py-14 lg:py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-cyan-light">Legal &amp; Compliance</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-2 leading-tight">
+        Terms of Service
+      </h1>
+      <p class="text-sm text-slate-300 mt-3">
+        Effective Date: January 1, 2026 &bull; {COMPANY.name} &bull; Serving Dallas–Fort Worth, TX
+      </p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 text-slate-700 leading-relaxed">
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">1. Acceptance of Terms</h2>
+        <p>
+          By accessing or using the {COMPANY.name} website, interactive payment estimators, or online service request forms, you agree to be bound by these Terms of Service and our <a href="/privacy-policy/" class="text-navy-900 font-semibold underline hover:text-cyan-700">Privacy Policy</a>. If you do not agree with these terms, please discontinue use of the website.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">2. Informational Estimates, Financing &amp; Rebate Disclaimers</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Online Payment Estimators:</strong> Monthly payment figures displayed on our Financing &amp; Rebates page are illustrative estimates only and do not constitute a binding credit offer. Actual APR, loan term, and approval depend on third-party lender underwriting.</li>
+          <li><strong>In-Home ACCA Manual J Sizing:</strong> Final system pricing requires an on-site evaluation, duct static pressure check, and ACCA Manual J load calculation performed by a licensed {COMPANY.name} specialist.</li>
+          <li><strong>Utility &amp; Manufacturer Rebates:</strong> Oncor utility rebates, weatherization/insulation incentives, and seasonal manufacturer cash-back programs are subject to utility fund availability, equipment eligibility, and program rules in effect at the time of installation.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">3. Written Service Agreements &amp; Homeowner Guarantees</h2>
+        <p>
+          All HVAC diagnostics, repairs, annual maintenance plans, and system replacements are governed by the signed written proposal and invoice executed between the property owner and {COMPANY.name}. Our 5 Ironclad Homeowner Guarantees apply in accordance with the specific terms written in your installation or service contract.
+        </p>
+      </div>
+
+      <div class="bg-slate-surface border border-slate-200 rounded-xl p-6">
+        <h2 class="text-xl font-bold text-navy-900 mb-3">4. SMS / Text Messaging Program Terms</h2>
+        <p class="mb-3">
+          By opting in to receive SMS messages from <strong>{COMPANY.name}</strong> via our web forms or service dispatch workflow, you agree to receive service-related text notifications such as appointment confirmations, technician arrival alerts, estimate updates, and customer support replies.
+        </p>
+        <ul class="list-disc pl-6 space-y-2 mb-3">
+          <li><strong>Program Name:</strong> {COMPANY.name} Service &amp; Support Alerts</li>
+          <li><strong>Message Frequency:</strong> Message frequency varies based on your active service requests and scheduled appointments.</li>
+          <li><strong>Cost Disclosure:</strong> Message and data rates may apply depending on your wireless carrier plan.</li>
+          <li><strong>Opt-Out &amp; Support:</strong> <strong>Reply STOP to opt out</strong> of future SMS messages at any time, or reply <strong>HELP</strong> for support.</li>
+        </ul>
+        <p>
+          Carriers are not liable for delayed or undelivered messages. View our <a href="/privacy-policy/" class="text-navy-900 font-semibold underline hover:text-cyan-700">Privacy Policy</a> for full details on how we protect mobile opt-in data.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">5. Intellectual Property</h2>
+        <p>
+          All content on this website—including text, custom calculators, technical guides, graphics, and the {COMPANY.name} name and logo—is owned by or licensed to {COMPANY.name} and protected under United States intellectual property laws. You may not copy, scrape, or republish site content for commercial use without prior written consent.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">6. Limitation of Liability &amp; Third-Party Links</h2>
+        <p>
+          This website is provided on an &ldquo;as-is&rdquo; and &ldquo;as-available&rdquo; basis. To the fullest extent permitted by Texas law, {COMPANY.name} disclaims liability for indirect or consequential damages arising from reliance on general website content or temporary site unavailability. Links to third-party financing portals or utility rebate websites are provided for convenience only and are governed by those third parties&rsquo; own terms.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-navy-900 mb-3">7. Governing Law &amp; Venue</h2>
+        <p>
+          These Terms of Service are governed by and construed in accordance with the laws of the State of Texas, without regard to conflict-of-law principles. Any dispute arising out of website use shall be brought exclusively in state or federal courts located in Dallas County, Texas.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
